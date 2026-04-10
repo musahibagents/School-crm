@@ -1,0 +1,24 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/overdue-fees",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/attendance-reminders",
+      "schedule": "0 11 * * *"
+    },
+    {
+      "path": "/api/cron/salary-generation",
+      "schedule": "0 2 1 * *"
+    },
+    {
+      "path": "/api/cron/performance-reports?period=WEEKLY",
+      "schedule": "0 22 * * 0"
+    },
+    {
+      "path": "/api/cron/cleanup",
+      "schedule": "0 4 * * 0"
+    }
+  ]
+}
